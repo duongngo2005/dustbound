@@ -1,0 +1,3 @@
+Paste this into a new Devin Cloud session with this repository selected.
+
+Read DUSTBOUND.md in full and all eight .agents/skills/*/SKILL.md files. Build DUSTBOUND from scratch in this repository. Follow the milestone order and start implementing immediately. Run both clients and the real room server in Devin Cloud. Preserve the keyboard-first design, 60 Hz deterministic combat, cinematic realism and rollback scope. Verify the playable 12-second exchange before scaling the movesets. Keep working through all achievable milestones, document evidence and blockers in STATUS.md, and report in Vietnamese. No spending or public deployment.
